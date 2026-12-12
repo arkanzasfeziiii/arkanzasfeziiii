@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="header.svg" width="100%" alt="Alireza Fazlollahi (Arkan), offensive security, Tehran">
+  <img src="header.svg" width="100%" alt="Alireza Fazlollahi (Arkanzas), offensive security, Tehran">
 </p>
 
 I've been doing offensive security since March 2021: web and network penetration tests, vulnerability
