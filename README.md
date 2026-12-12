@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="header.svg" width="100%" alt="Alireza Fazlollahi (Arkanzas), offensive security, Tehran">
+  <img src="header.svg" width="100%" alt="Alireza Fazlollahi (Arkan), offensive security, Tehran">
 </p>
 
 I've been doing offensive security since March 2021: web and network penetration tests, vulnerability
@@ -42,6 +42,6 @@ build     Python · Rust · JavaScript · FastAPI · SQLite · Docker · Linux (
 
 ### Find me
 
-[arkanzasfeziii.ir](https://arkanzasfeziii.ir) &nbsp;·&nbsp; Instagram [@nullpath.arkanzas](https://instagram.com/nullpath.arkanzas)
+[arkanzasfeziii.ir](https://arkanzasfeziii.ir) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/arkanzasfeziii) &nbsp;·&nbsp; Instagram [@nullpath.arkanzas](https://instagram.com/nullpath.arkanzas)
 
 <sub>Persian · English</sub>
