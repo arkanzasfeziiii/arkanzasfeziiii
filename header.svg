@@ -35,7 +35,7 @@
       <text x="34" y="102"><tspan fill="#58ffa0">❯</tspan><tspan fill="#d8ffe8" dx="10">whoami</tspan></text>
     </g>
     <g clip-path="url(#c2)" filter="url(#glow)">
-      <text x="34" y="134" fill="#3cff6e" font-size="28" font-weight="700" letter-spacing="1">Alireza Fazlollahi <tspan fill="#2f9654" font-weight="400" font-size="20">· Arkan</tspan></text>
+      <text x="34" y="134" fill="#3cff6e" font-size="28" font-weight="700" letter-spacing="1">Alireza Fazlollahi <tspan fill="#2f9654" font-weight="400" font-size="20">· Arkanzas</tspan></text>
     </g>
     <g clip-path="url(#c3)">
       <text x="34" y="174"><tspan fill="#58ffa0">❯</tspan><tspan fill="#d8ffe8" dx="10">cat role.txt</tspan></text>
